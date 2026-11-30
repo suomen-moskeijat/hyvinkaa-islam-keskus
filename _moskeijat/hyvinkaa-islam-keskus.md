@@ -63,7 +63,7 @@ esittely:
   fi: Emme ole vain rukoushuone. Olemme naapureita, ystäviä ja hyvinkääläisiä. Tervetuloa kaikille – uskonnosta riippumatta.
   en: We are not just a prayer room. We are neighbours, friends and people of Hyvinkää. Everyone is welcome – regardless of religion.
   ar: لسنا مجرد مصلّى، بل جيران وأصدقاء وأهل هيفينكا. أهلاً بالجميع بغض النظر عن الدين.
-  so: Waxaan nahay oo kaliya masjid. Waxaan nahay dad isku deegaan, saaxiibba, iyo dad ka dhalan Hyvinkää. Ka soo dhowow si gaar ah dhamaan - diinta una kaari maaha.
+  so: Waxaan nahay qalabka salaada. Waxaan nahay nabar, sahabo iyo reer Hyvinkää. Kaalay wacan siyaabo wadajir ah – diinta una wada gudboon.
 tunnuslause:
   fi: "Paikka rauhalle, rukoukselle ja oppimiselle."
   en: "A place for peace, prayer and learning."

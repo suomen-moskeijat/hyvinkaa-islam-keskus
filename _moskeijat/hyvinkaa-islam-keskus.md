@@ -55,13 +55,15 @@ alku:
     linkki: /palvelut/lasten-opetus/
 
 hero_tunniste:
-  fi: "Hyvinkää"
-  en: "Hyvinkää"
-  ar: "هيفينكا"
+  fi: Hyvinkää
+  en: Hyvinkää
+  ar: هيفينكا
+  so: Hyvinkää
 esittely:
-  fi: "Emme ole vain rukoushuone. Olemme naapureita, ystäviä ja hyvinkääläisiä. Tervetuloa kaikille – uskonnosta riippumatta."
-  en: "We are not just a prayer room. We are neighbours, friends and people of Hyvinkää. Everyone is welcome – regardless of religion."
-  ar: "لسنا مجرد مصلّى، بل جيران وأصدقاء وأهل هيفينكا. أهلاً بالجميع بغض النظر عن الدين."
+  fi: Emme ole vain rukoushuone. Olemme naapureita, ystäviä ja hyvinkääläisiä. Tervetuloa kaikille – uskonnosta riippumatta.
+  en: We are not just a prayer room. We are neighbours, friends and people of Hyvinkää. Everyone is welcome – regardless of religion.
+  ar: لسنا مجرد مصلّى، بل جيران وأصدقاء وأهل هيفينكا. أهلاً بالجميع بغض النظر عن الدين.
+  so: Waxaan nahay oo kaliya masjid. Waxaan nahay dad isku deegaan, saaxiibba, iyo dad ka dhalan Hyvinkää. Ka soo dhowow si gaar ah dhamaan - diinta una kaari maaha.
 tunnuslause:
   fi: "Paikka rauhalle, rukoukselle ja oppimiselle."
   en: "A place for peace, prayer and learning."
@@ -132,8 +134,8 @@ galleria:
 artikkelit:
   lahteet: []
 etusivu:
-  - osio: palvelut
   - osio: tapahtumat
+  - osio: palvelut
   - osio: artikkelit
   - osio: meista
   - osio: galleria
@@ -157,4 +159,8 @@ tapahtumat_johdanto:
   en: Regular activities and upcoming events.
   ar: الأنشطة المنتظمة والفعاليات القادمة.
   so: Hawlaha joogtada ah iyo dhacdooyinka soo socda.
+kone_kaannos:
+  etusivu:
+    - hero_tunniste.so
+    - esittely.so
 ---

@@ -9,3 +9,4 @@ moskeija: hyvinkaa-islam-keskus     # tiedosto _moskeijat/hyvinkaa-islam-keskus.
 url: "https://hyvinkaaislamkeskus.fi"
 baseurl: ""
 kaannos: automaattinen   # automaattinen = tallennus kääntää puuttuvat tekstit tekoälyllä, vain_suomi = ei käännetä (hallintapaneeli → Asetukset)
+kielet: [fi, en, ar]   # sivuston kielivalikko (hallintapaneeli → Asetukset)

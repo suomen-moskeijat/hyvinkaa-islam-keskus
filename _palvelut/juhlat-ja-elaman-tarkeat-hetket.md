@@ -3,8 +3,8 @@ title: Juhlat ja elämän tärkeät hetket
 kuvake: tahti
 kuvaus:
   fi: Tarawih-rukoukset, Eid-rukoukset ja islamilaiset avioliitot (nikah) sekä yhteisöllisiä kokoontumisia.
-  en: Tarawih prayers, Eid prayers, funeral prayer (janazah), Islamic marriages (nikah) and community gatherings.
-  ar: صلاة التراويح وصلاة العيد وصلاة الجنازة وعقود النكاح واللقاءات المجتمعية.
+  en: Tarawih prayers, Eid prayers, Islamic marriages (nikah) and community gatherings.
+  ar: صلاة التراويح وصلاة العيد وعقود النكاح واللقاءات المجتمعية.
 yhteys: false
 otsikko_en: Celebrations and important moments in life
 otsikko_ar: الاحتفالات واللحظات المهمة في الحياة

@@ -6,8 +6,8 @@ kuvaus:
   en: Tarawih prayers, Eid prayers, funeral prayer (janazah), Islamic marriages (nikah) and community gatherings.
   ar: صلاة التراويح وصلاة العيد وصلاة الجنازة وعقود النكاح واللقاءات المجتمعية.
 yhteys: false
-otsikko_en: Contact Us
-otsikko_ar: تواصل معنا
+otsikko_en: Celebrations and important moments in life
+otsikko_ar: الاحتفالات واللحظات المهمة في الحياة
 jarjestys: 1
 toiminto: nappi
 yhteys_teksti:
